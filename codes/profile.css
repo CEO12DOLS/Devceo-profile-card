@@ -1,0 +1,122 @@
+body{
+    display: flex;
+    height: 100vh;
+    margin: 0;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+#card{
+   max-width: 400px;
+   padding: 10px 50px 30px 50px;
+   margin: 0 10px;
+   border-radius: 15px;
+   background-color: rgba(34, 4, 58, 0.918);
+   color: white;
+}
+@media (max-width: 350px) {
+    #card{
+        max-width: 220px;
+    }
+}
+@media (max-width: 300px) {
+    #card{
+        max-width: 190px;
+    }
+}
+.first-page.open{
+    display: none;
+}
+.screenview{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+   width: 150px;
+   height: 150px;
+   background-repeat: no-repeat;
+   border-radius: 50%;
+}
+.bio{
+    line-height: 1.5;
+}
+.card-name{
+    text-align: center;
+    font-weight: bold;
+    font-size: 25px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid #fff;
+    padding-top: 30px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: #000000;
+    background-color: rgb(212, 206, 206);
+    padding: 10px;
+    border-radius: 7px;
+    width: 70px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 18px;
+}
+nav a:nth-child(2){
+    background-color: rgba(135, 26, 236, 0.945);
+    color: #fff;
+}
+.hobdis{
+    display: none;
+}
+.hobdis.active{
+    display: inline;
+}
+@media (max-width: 350px) {
+    .hobdis{
+        max-width: 220px;
+    }
+}
+@media (max-width: 300px) {
+    .hobdis{
+        max-width: 190px;
+    }
+}
+.hobdis p{
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+li{
+    list-style-type: decimal;
+}
+li{
+    font-size: 18px;
+    margin-bottom: 7px;
+}
+#current-time{
+    margin-bottom: 20px;
+}
+.ct{
+    display: inline;
+}
+#more-btn{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+}
+#less-btn{
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+}
