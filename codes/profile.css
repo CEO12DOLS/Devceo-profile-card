@@ -13,6 +13,7 @@ body{
    border-radius: 15px;
    background-color: rgba(34, 4, 58, 0.918);
    color: white;
+   overflow-x: hidden;
 }
 @media (max-width: 350px) {
     #card{
@@ -50,7 +51,6 @@ img{
 }
 nav{
     display: flex;
-    justify-content: center;
     align-items: center;
     gap: 10px;
     border-top: 1px solid #fff;
@@ -58,13 +58,14 @@ nav{
     border-bottom: 1px solid #fff;
     padding-bottom: 30px;
 }
+
 nav a{
     text-decoration: none;
     color: #000000;
     background-color: rgb(212, 206, 206);
     padding: 10px;
     border-radius: 7px;
-    width: 70px;
+    width: 85px;
     text-align: center;
     font-weight: 500;
     font-size: 18px;
